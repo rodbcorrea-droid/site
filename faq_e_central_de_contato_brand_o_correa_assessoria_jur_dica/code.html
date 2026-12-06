@@ -1,0 +1,762 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Source+Sans+3:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-container": "#4e6676", "tertiary-fixed-dim": "#e4c27f", "on-primary": "#ffffff", "on-secondary": "#ffffff", "surface-container-high": "#ece7e4", "on-error-container": "#93000a", "primary-fixed": "#ffdea6", "outline-variant": "#d1c5b4", "on-secondary-fixed": "#031e2c", "on-tertiary-fixed-variant": "#5a430b", "on-surface": "#1c1b19", "on-tertiary": "#ffffff", "on-error": "#ffffff", "outline": "#7f7667", "primary-container": "#7d5f22", "surface-container-highest": "#e6e2de", "inverse-surface": "#32302e", "surface-tint": "#775a1d", "surface-container-low": "#f7f3ef", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#b1cadc", "surface-bright": "#fdf8f5", "surface-variant": "#e6e2de", "on-primary-fixed": "#271900", "surface-dim": "#ddd9d6", "primary-fixed-dim": "#e8c17a", "surface-container": "#f2ede9", "error": "#ba1a1a", "on-primary-container": "#ffdda1", "secondary": "#4a6171", "secondary-fixed": "#cde6f9", "primary": "#62470a", "on-tertiary-container": "#ffdd9a", "on-tertiary-fixed": "#261a00", "on-surface-variant": "#4e4639", "tertiary-container": "#7a6027", "inverse-on-surface": "#f5f0ec", "tertiary-fixed": "#ffdf9f", "secondary-container": "#cae3f6", "on-background": "#1c1b19", "background": "#fdf8f5", "error-container": "#ffdad6", "on-secondary-fixed-variant": "#324a59", "surface": "#fdf8f5", "on-primary-fixed-variant": "#5d4205", "inverse-primary": "#e8c17a", "tertiary": "#604810" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-mobile": "1.25rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "gutter-mobile": "1rem", "margin": "3rem", "space-xl": "2.5rem", "gutter": "1.5rem", "space-md": "1rem" }, "fontFamily": { "label-lg": ["\"Source Sans 3\""], "body-sm": ["\"Source Sans 3\""], "body-xl": ["\"Source Sans 3\""], "body-md": ["\"Source Sans 3\""], "headline-lg-mobile": ["EB Garamond"], "headline-xl-mobile": ["EB Garamond"], "label-sm": ["\"Source Sans 3\""], "headline-md": ["EB Garamond"], "label-md": ["\"Source Sans 3\""], "headline-xl": ["EB Garamond"], "body-lg": ["\"Source Sans 3\""], "headline-lg": ["EB Garamond"], "headline-sm": ["EB Garamond"] }, "fontSize": { "label-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "body-xl": ["20px", { "lineHeight": "32px", "fontWeight": "400" }], "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }], "headline-xl-mobile": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }], "headline-md": ["26px", { "lineHeight": "34px", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.03em", "fontWeight": "600" }], "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(28,27,25,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-4"><img alt="Brandão Correa Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBfN8ur2Y5GkoT1sGrHXxqBuMDD6H1H4wvB1_6g5izbI3Uif1TO3wF4w2Vs7i9sfT7ngbaP5nsNDMXL962wDkQPqEnEhOg7fHxOMjyUT08xrybHMV3rgj-m5ZLimK6xh_CD3VejrBoryxreN88mMRonx0WrpG5HY_gyn-atyaZcv9jhlkgm46g9k0BwRmBKWJRf4KlM_G3iLoT0UTL-CjX6-7gf3Yags42pLVTO29nHDQ"><div class="flex flex-col justify-center"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">Brandão Correa</span><span class="hidden sm:inline-block px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider">OAB/MT 16.113</span></div><span class="hidden md:block font-label-sm text-label-sm text-on-surface-variant">Advocacia Previdenciária &amp; Trabalhista</span></div></div><nav class="hidden xl:flex items-center gap-6" data-active-classes="text-primary font-semibold border-b-2 border-primary"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="inicio" href="#">Início</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="areas-de-atuacao" href="#">Áreas de Atuação</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2 flex items-center gap-2" data-path="blog-e-noticias-ia" href="#"><span>Blog &amp; Notícias IA</span><span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-secondary-container text-on-secondary-container animate-pulse">Hoje IA</span></a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="artigo-do-dia" href="#">Artigo do Dia</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="mutirao-de-pericias" href="#mutirao">Mutirão de Perícias</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="sobre-o-escritorio" href="#">Sobre</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="contato" href="#">Contato</a></nav><div class="flex items-center gap-3"><a class="hidden lg:inline-flex items-center px-4 py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" href="#">Portal do Cliente</a><a class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_2px_8px_-2px_rgba(28,27,25,0.04)] font-label-md text-label-md" href="https://wa.me/5565996644169" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span class="font-medium">WhatsApp Plantão</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Hero Header / Breadcrumb & Lead -->
+<section class="w-full bg-surface-container-low/70 py-12 lg:py-16">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<!-- Breadcrumb -->
+<nav aria-label="Navegação estrutural" class="flex items-center gap-2 mb-6">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Início</span>
+</a>
+<span class="text-outline-variant font-label-md text-label-md">/</span>
+<span class="font-label-md text-label-md text-primary font-semibold">FAQ e Contato Oficial</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+<div class="lg:col-span-8 space-y-4">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high text-primary shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Central de Atendimento &amp; Base de Conhecimento Previdenciário</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface font-semibold tracking-tight leading-tight">
+            Tire suas Dúvidas e Fale com Nossos Advogados
+          </h1>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-3xl leading-relaxed">
+            Respostas diretas e transparentes sobre benefícios do INSS, aposentadorias, acidentes e prazos processuais. Se preferir um atendimento personalizado, fale diretamente com nossa equipe pelo WhatsApp oficial, agende uma consulta por videoconferência ou utilize nosso formulário rápido.
+          </p>
+</div>
+<div class="lg:col-span-4 flex flex-col justify-end items-start lg:items-end gap-3">
+<div class="flex items-center gap-3 p-3.5 bg-surface-container-lowest rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[26px]">gavel</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-semibold">Dr. Rodrigo Brandão Correa</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Advogado Responsável · OAB/MT 16.113</div>
+<div class="font-label-sm text-label-sm text-primary font-medium flex items-center gap-1 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                Plantão Digital Ativo Hoje
+              </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Access 4-Card Grid -->
+<section class="w-full py-12">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1: WhatsApp Plantão -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">chat</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">Imediato</span>
+</div>
+<div class="space-y-1.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">WhatsApp Oficial</h2>
+<div class="font-label-lg text-label-lg text-primary font-semibold">(65) 99664-4169</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Resposta rápida por advogados e equipe jurídica, envio seguro de laudos e triagem prévia do seu benefício.
+              </p>
+</div>
+</div>
+<div class="pt-6">
+<a class="inline-flex items-center justify-center w-full gap-2 px-4 py-3 rounded-lg bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container font-label-md text-label-md transition-all shadow-sm" href="https://wa.me/5565996644169?text=Ol%C3%A1%21%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20com%20o%20escrit%C3%B3rio%20Brand%C3%A3o%20Correa." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Iniciar no WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Card 2: Agendamento de Consulta Online -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-lg bg-surface-container text-primary flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">video_camera_front</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Google Meet</span>
+</div>
+<div class="space-y-1.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Consulta Online</h2>
+<div class="font-label-lg text-label-lg text-on-surface font-semibold">Videoconferência Marcada</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Escolha o melhor dia e horário na agenda oficial para um atendimento individualizado com o Dr. Rodrigo.
+              </p>
+</div>
+</div>
+<div class="pt-6">
+<a class="inline-flex items-center justify-center w-full gap-2 px-4 py-3 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-all" href="#contato-direto">
+<span class="material-symbols-outlined text-[18px]">event</span>
+<span>Agendar Horário Online</span>
+</a>
+</div>
+</div>
+<!-- Card 3: Portal do Cliente -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-lg bg-surface-container text-on-surface-variant flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">folder_shared</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Área Restrita</span>
+</div>
+<div class="space-y-1.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Portal do Cliente</h2>
+<div class="font-label-lg text-label-lg text-on-surface font-semibold">Consulta Processual 24h</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Acompanhe o andamento das petições, intimações, laudos periciais e relatórios em tempo real.
+              </p>
+</div>
+</div>
+<div class="pt-6">
+<a class="inline-flex items-center justify-center w-full gap-2 px-4 py-3 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Acessar Portal do Cliente</span>
+</a>
+</div>
+</div>
+<!-- Card 4: Sede em Cuiabá & Telefone -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-lg bg-surface-container text-primary flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">apartment</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">Presencial</span>
+</div>
+<div class="space-y-1.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Sede em Cuiabá / MT</h2>
+<div class="font-label-lg text-label-lg text-primary font-semibold">(65) 3052-5278</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Rua Gago Coutinho, 520, Cuiabá - MT. Atendimento presencial com hora marcada e digital para todo o país.
+              </p>
+</div>
+</div>
+<div class="pt-6">
+<a class="inline-flex items-center justify-center w-full gap-2 px-4 py-3 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-all" href="#mapa-sede">
+<span class="material-symbols-outlined text-[18px]">navigation</span>
+<span>Ver Localização &amp; Horário</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive FAQ Knowledge Base Section -->
+<section class="w-full py-16 bg-surface-container-low/40">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="max-w-3xl mx-auto text-center space-y-4 mb-10">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>Base de Conhecimento Prático</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold">
+          Perguntas Frequentes sobre seus Direitos Previdenciários
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Navegue pelas categorias abaixo ou pesquise diretamente o seu caso. Esclarecimentos embasados na legislação vigente e na prática jurídica perante o INSS e a Justiça Federal.
+        </p>
+<!-- Search Bar -->
+<div class="relative max-w-xl mx-auto pt-4">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-[22px]">search</span>
+<input class="w-full h-13 pl-12 pr-10 rounded-xl bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-sm focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all placeholder:text-outline" id="faq-search-input" placeholder="Digite palavras como &#39;perícia&#39;, &#39;descarte&#39;, &#39;CAT&#39;, &#39;BPC&#39;..." type="text">
+<button class="hidden absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-on-surface p-1" id="clear-search-btn">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Category Filter Chips -->
+<div class="flex flex-wrap items-center justify-center gap-2.5 mb-10 pb-2 overflow-x-auto" id="faq-category-filters">
+<button class="faq-filter-btn px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all" data-cat="all">
+          Todas as Perguntas (11)
+        </button>
+<button class="faq-filter-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" data-cat="incapacidade">
+          Incapacidade &amp; Acidente
+        </button>
+<button class="faq-filter-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" data-cat="aposentadorias">
+          Aposentadorias &amp; Reforma
+        </button>
+<button class="faq-filter-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" data-cat="bpc">
+          BPC / LOAS &amp; Maternidade
+        </button>
+<button class="faq-filter-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-container-high transition-all" data-cat="honorarios">
+          Honorários &amp; Atendimento Online
+        </button>
+</div>
+<!-- Accordion List -->
+<div class="max-w-4xl mx-auto space-y-4" id="faq-list">
+<!-- Item 1 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="incapacidade">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">01</span>
+<span>O que fazer se o INSS negou ou cortou meu auxílio-doença?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+              Quando o INSS indefere ou cessa indevidamente o benefício por incapacidade temporária (auxílio-doença), você possui basicamente dois caminhos jurídicos: o <strong>Recurso Administrativo</strong> (no prazo fatal de 30 dias contados da ciência da decisão) e o <strong>Ajuizamento de Ação Judicial</strong> com pedido de liminar e perícia médica judicial imparcial.
+            </p>
+<p>
+              Na prática, o recurso administrativo costuma demorar muitos meses na Junta de Recursos sem nova avaliação médica presencial. Por isso, a via judicial na Justiça Federal costuma ser a mais célere e segura, pois um médico perito nomeado pelo juiz federal — especialista na sua patologia — reavaliará seu prontuário, receitas atualizadas e exames, garantindo que o INSS restabeleça o benefício com o pagamento retroativo desde a data da cessação indevida.
+            </p>
+<div class="p-3.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">info</span>
+<span class="font-body-sm text-body-sm text-on-surface"><strong>Documentos essenciais:</strong> Relatórios médicos detalhados com CID, indicação explícita de tempo estimado de afastamento, receituários e a Carta de Indeferimento do Meu INSS.</span>
+</div>
+</div>
+</details>
+<!-- Item 2 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="incapacidade">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">02</span>
+<span>Quem tem direito ao Auxílio-Acidente e posso continuar trabalhando com carteira assinada?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+<strong>Sim!</strong> O Auxílio-Acidente tem natureza puramente <strong>indenizatória</strong>, o que significa que ele NÃO substitui o salário. Você pode continuar trabalhando normalmente com a carteira de trabalho assinada (CLT) ou como contribuinte individual, recebendo simultaneamente seu salário integral da empresa e o benefício mensal pago pelo INSS.
+            </p>
+<p>
+              O direito nasce quando o segurado sofre qualquer tipo de acidente (seja no trânsito, em casa, no lazer ou típico de trabalho) e, após a consolidação das lesões, resta uma sequela definitiva que reduza — ainda que em grau mínimo — a sua capacidade para exercer a atividade habitual. O valor corresponde a <strong>50% do salário de benefício</strong> e é pago mensalmente até a sua futura aposentadoria.
+            </p>
+</div>
+</details>
+<!-- Item 3 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="incapacidade">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">03</span>
+<span>Sofri um acidente de trabalho e a empresa não emitiu a CAT. O que fazer?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+              Se o empregador se recusar ou omitir o registro da Comunicação de Acidente de Trabalho (CAT) até o primeiro dia útil seguinte, a legislação previdenciária autoriza expressamente que a CAT seja cadastrada pelo <strong>próprio trabalhador acidentado, por seus dependentes, pelo médico que fez o atendimento ou pelo sindicato da categoria</strong> diretamente no sistema eletrônico do INSS.
+            </p>
+<p>
+              O enquadramento acidentário (espécie B91) é indispensável para resguardar a sua <strong>estabilidade no emprego por 12 meses</strong> após a alta médica, a continuidade dos depósitos do FGTS pela empresa durante todo o período de afastamento e o direito a eventuais reparações civis de danos morais e materiais.
+            </p>
+</div>
+</details>
+<!-- Item 4 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="aposentadorias">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">04</span>
+<span>Qual é a idade e tempo de contribuição mínimos após a Reforma da Previdência (EC 103/2019)?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+              Pela <strong>Regra Geral Definitiva</strong> para quem começou a contribuir a partir de 13/11/2019:
+            </p>
+<ul class="list-disc pl-5 space-y-1">
+<li><strong>Mulheres:</strong> 62 anos de idade + 15 anos de contribuição.</li>
+<li><strong>Homens:</strong> 65 anos de idade + 20 anos de contribuição.</li>
+</ul>
+<p>
+              Porém, para quem já contribuía antes da Reforma, existem <strong>5 regras de transição</strong> ativas (Sistema de Pontos, Idade Mínima Progressiva, Pedágio de 50%, Pedágio de 100% e Regra de Transição por Idade). Um <em>Planejamento Previdenciário</em> aponta qual dessas regras proporciona a concessão no menor tempo possível com o maior valor monetário mensal.
+            </p>
+</div>
+</details>
+<!-- Item 5 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="aposentadorias">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">05</span>
+<span>O que é o &#34;Descarte Inteligente de Menores Salários&#34; e como ele pode aumentar minha aposentadoria?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+              Criado pelo <strong>artigo 26, § 6º, da Emenda Constitucional 103/2019</strong>, o descarte inteligente permite excluir do cálculo salários de contribuição muito baixos que estariam puxando a média geral da sua aposentadoria para baixo.
+            </p>
+<p>
+              A condição é que, após o descarte desses meses, o segurado ainda mantenha o tempo mínimo de contribuição exigido para a modalidade pretendida. O cálculo exige simulação matemática precisa por software especializado de cálculos jurídicos, pois ao descartar um mês, perde-se o tempo correspondente para os acréscimos percentuais de 2% que superam os 15/20 anos. Quando bem aplicado, esse mecanismo pode elevar o valor do benefício em até 40%.
+            </p>
+</div>
+</details>
+<!-- Item 6 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="aposentadorias">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">06</span>
+<span>Como comprovar os 15 anos de atividade rural na Aposentadoria Rural?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+              A comprovação da atividade rural no regime de economia familiar exige o que chamamos no Direito de <strong>início de prova material contemporânea</strong>, complementada por testemunhas ou pela Autodeclaração Rural homologada no INSS.
+            </p>
+<p>
+              Documentos aceitos incluem: Certidão de casamento ou nascimento com qualificação do trabalhador ou pais como lavrador/agricultor; Contratos de arrendamento, parceria ou comodato rural; Notas fiscais de produtor rural e bloco de notas; Certidão do INCRA e declaração do ITR; Declaração de aptidão ao Pronaf (DAP/CAF); e Histórico escolar de escola rural da época.
+            </p>
+</div>
+</details>
+<!-- Item 7 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="aposentadorias">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">07</span>
+<span>Pessoas com Deficiência (PCD) têm direito a regras mais vantajosas de aposentadoria?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+<strong>Sim, com ampla vantagem!</strong> Regulamentada pela <strong>Lei Complementar 142/2013</strong>, a aposentadoria da pessoa com deficiência não sofreu as restrições graves da Reforma da Previdência.
+            </p>
+<p>
+              Ela pode ser concedida por idade (60 anos para homens e 55 para mulheres, independentemente do grau) ou por tempo de contribuição reduzido conforme a perícia biopsicossocial do INSS:
+            </p>
+<ul class="list-disc pl-5 space-y-1">
+<li><strong>Grau Grave:</strong> 25 anos de contribuição (homens) e 20 anos (mulheres).</li>
+<li><strong>Grau Moderado:</strong> 29 anos (homens) e 24 anos (mulheres).</li>
+<li><strong>Grau Leve:</strong> 33 anos (homens) e 28 anos (mulheres).</li>
+</ul>
+<p>Além disso, a fórmula de cálculo mantém a base de 100% da média, sem a incidência prejudicial do fator previdenciário se este reduzir a renda.</p>
+</div>
+</details>
+<!-- Item 8 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="bpc">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">08</span>
+<span>Nunca paguei o INSS. Posso receber o BPC/LOAS de 1 salário mínimo?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+<strong>Sim.</strong> O Benefício de Prestação Continuada (BPC/LOAS) é um benefício de natureza assistencial, previsto na Lei 8.742/93, que <strong>não exige nenhuma contribuição prévia</strong> ao INSS.
+            </p>
+<p>
+              Para ter direito, é necessário cumprir dois pilares fundamentais:
+            </p>
+<ol class="list-decimal pl-5 space-y-1">
+<li><strong>Condição Pessoal:</strong> Ter idade igual ou superior a 65 anos OU possuir impedimento de longo prazo de natureza física, mental, intelectual ou sensorial (perícia médica e social).</li>
+<li><strong>Vulnerabilidade Econômica:</strong> Renda familiar per capita de até 1/4 do salário mínimo (com flexibilização judicial para descontar gastos contínuos com remédios, fraldas e tratamentos médicos essenciais) e registro ativo e atualizado no <strong>CadÚnico</strong> do CRAS.</li>
+</ol>
+</div>
+</details>
+<!-- Item 9 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="bpc">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">09</span>
+<span>Mães desempregadas ou autônomas têm direito ao salário-maternidade de 120 dias?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+<strong>Muitas mães desconhecem esse direito e perdem valores expressivos.</strong> A segurada desempregada tem direito ao salário-maternidade de 120 dias pago diretamente pelo INSS, desde que o parto ocorra dentro do chamado <em>período de graça</em> (que pode durar de 12 a 36 meses após a rescisão de contrato, conforme o tempo prévio de carteira assinada).
+            </p>
+<p>
+              Para MEI (Microempreendedora Individual) e contribuintes facultativas ou individuais, a lei exige carência mínima de <strong>10 contribuições mensais</strong> pagas antes do nascimento ou da adoção.
+            </p>
+</div>
+</details>
+<!-- Item 10 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="honorarios">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">10</span>
+<span>Como funcionam os honorários advocatícios e a contratação do escritório?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+              Trabalhamos com base na <strong>máxima transparência, ética e segurança jurídica</strong>. Toda prestação de serviços é formalizada previamente por Contrato de Honorários e Procuração com poderes específicos, estritamente alinhados à Tabela de Honorários da OAB/MT e ao Código de Ética e Disciplina da Advocacia.
+            </p>
+<p>
+              Na esmagadora maioria das demandas previdenciárias de concessão e restabelecimento, atuamos na modalidade de <em>êxito</em> (quota litis): o cliente não arca com valores mensais antecipados pelo trabalho ordinário, e os honorários são devidos apenas quando o benefício for deferido e os valores atrasados forem pagos pelo INSS ou pela Justiça. Não realizamos cobranças não documentadas.
+            </p>
+</div>
+</details>
+<!-- Item 11 -->
+<details class="faq-item group bg-surface-container-lowest rounded-xl shadow-sm transition-all overflow-hidden open:shadow-md" data-category="honorarios">
+<summary class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none select-none text-left font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 text-sm font-bold">11</span>
+<span>Moro fora de Cuiabá/MT ou em outro estado. Posso ser atendido 100% online?</span>
+</div>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform shrink-0">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-2 font-body-md text-body-md text-on-surface-variant space-y-3 leading-relaxed bg-surface-container-lowest">
+<p>
+<strong>Perfeitamente.</strong> O escritório Brandão Correa possui infraestrutura tecnológica adaptada para atender clientes de todos os municípios de Mato Grosso e de todos os estados do Brasil, em total conformidade com o Provimento nº 205/2021 do Conselho Federal da OAB.
+            </p>
+<p>
+              Os processos judiciais previdenciários no Brasil tramitam 100% de forma digital (via PJe, e-Proc ou Projudi). Nossos clientes realizam o envio de documentos fotografados pelo próprio celular, assinam procurações com validade jurídica utilizando a conta Gov.br (prata ou ouro) e realizam consultas por videoconferência com acolhimento humano e conforto total.
+            </p>
+</div>
+</details>
+</div>
+<!-- No Results Message -->
+<div class="hidden max-w-md mx-auto text-center py-10 space-y-3" id="faq-empty-state">
+<span class="material-symbols-outlined text-on-surface-variant text-[44px]">sentiment_neutral</span>
+<div class="font-headline-sm text-headline-sm text-on-surface">Nenhuma pergunta encontrada</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Não localizou a resposta para sua situação específica? Fale agora mesmo com nossa equipe pelo plantão do WhatsApp.
+        </p>
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm" href="https://wa.me/5565996644169" rel="noopener noreferrer" target="_blank">
+<span>Consultar no Plantão</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Dual Column: Institutional Contact Details & Interactive Dispatch Form -->
+<section class="w-full py-16" id="contato-direto">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Column Left: Institutional Info & Security -->
+<div class="lg:col-span-5 space-y-8">
+<div class="space-y-3">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[16px]">contact_support</span>
+<span>Canais Oficiais Verificados</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold leading-tight">
+              Fale Diretamente com Nosso Escritório
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Nosso atendimento une o rigor técnico de mais de 10 anos de experiência jurídica com a humanização necessária para acolher você e sua família nos momentos mais delicados.
+            </p>
+</div>
+<!-- Channel List -->
+<div class="space-y-4">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">phone_iphone</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-label-md text-label-md text-on-surface-variant font-medium">WhatsApp Plantão Jurídico</div>
+<a class="font-headline-sm text-headline-sm text-primary hover:underline font-semibold" href="https://wa.me/5565996644169">(65) 99664-4169</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mensagens de texto e áudio com triagem ágil.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-label-md text-label-md text-on-surface-variant font-medium">Telefone Fixo / Recepção</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold">(65) 3052-5278</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Linha telefônica direta de segunda a sexta-feira.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-label-md text-label-md text-on-surface-variant font-medium">E-mail Institucional</div>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary transition-colors font-semibold" href="mailto:rodbcorrea@gmail.com">rodbcorrea@gmail.com</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Para envio de notificações, pareceres e termos.</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-4" id="mapa-sede">
+<div class="w-10 h-10 rounded-lg bg-surface-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<div class="space-y-0.5">
+<div class="font-label-md text-label-md text-on-surface-variant font-medium">Sede Física em Cuiabá</div>
+<div class="font-body-md text-body-md text-on-surface font-semibold">Rua Gago Coutinho, 520, Cuiabá - MT</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">CEP: 78005-730 · Horário: 08h às 18h (Cuiabá)</div>
+</div>
+</div>
+</div>
+<!-- Security & LGPD Disclaimer Box -->
+<div class="p-5 rounded-xl bg-surface-container border-l-4 border-primary space-y-2 shadow-sm">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[18px]">security</span>
+<span>Garantia de Segurança Digital e Ética OAB</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<strong>Sigilo Absoluto:</strong> Todas as informações trocadas são resguardadas pelo sigilo profissional (Estatuto da OAB) e pela Lei Geral de Proteção de Dados (LGPD). Nosso escritório <strong>nunca</strong> solicita senhas bancárias e não cobra valores por meio de transferências sem a devida identificação contratual.
+            </p>
+</div>
+</div>
+<!-- Column Right: Fast WhatsApp Form -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-lowest p-8 lg:p-10 rounded-2xl shadow-sm space-y-6">
+<div class="space-y-2">
+<div class="inline-flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>Triagem Imediata</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">
+                Envie sua Mensagem para a Equipe Jurídica
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Preencha os campos abaixo para gerar um resumo detalhado e dar início à análise prévia pelo WhatsApp.
+              </p>
+</div>
+<form class="space-y-5" id="contact-form" onsubmit="handleFormSubmit(event)">
+<!-- Name Field -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface font-semibold" for="client-name">
+                  Nome Completo *
+                </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">person</span>
+<input class="w-full h-13 pl-11 pr-4 rounded-lg bg-surface text-on-surface font-body-md text-body-md border-0 ring-1 ring-outline-variant/40 focus:ring-2 focus:ring-primary focus:outline-none transition-all" id="client-name" name="client-name" placeholder="Ex.: Maria de Lourdes da Silva" required type="text">
+</div>
+</div>
+<!-- Phone / WhatsApp Field -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface font-semibold" for="client-phone">
+                  Número de WhatsApp com DDD *
+                </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">smartphone</span>
+<input class="w-full h-13 pl-11 pr-4 rounded-lg bg-surface text-on-surface font-body-md text-body-md border-0 ring-1 ring-outline-variant/40 focus:ring-2 focus:ring-primary focus:outline-none transition-all" id="client-phone" name="client-phone" placeholder="Ex.: (65) 99999-9999" required type="tel">
+</div>
+</div>
+<!-- Subject / Benefit Type -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface font-semibold" for="case-type">
+                  Qual é o assunto da sua consulta? *
+                </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">category</span>
+<select class="w-full h-13 pl-11 pr-10 rounded-lg bg-surface text-on-surface font-body-md text-body-md border-0 ring-1 ring-outline-variant/40 focus:ring-2 focus:ring-primary focus:outline-none transition-all appearance-none cursor-pointer" id="case-type" name="case-type" required>
+<option disabled selected value>Selecione a área principal</option>
+<option value="Auxílio-Doença ou Incapacidade Negada">Auxílio-Doença ou Incapacidade Negada / Cortada</option>
+<option value="Auxílio-Acidente ou Sequela de Trabalho">Auxílio-Acidente ou Sequela de Trabalho / Trânsito</option>
+<option value="Aposentadoria por Idade ou Tempo de Contribuição">Aposentadoria por Idade / Tempo de Contribuição</option>
+<option value="Planejamento e Regras de Transição">Planejamento Previdenciário &amp; Regras de Transição</option>
+<option value="BPC / LOAS (Idoso ou Deficiência)">BPC / LOAS (Idoso 65+ ou Pessoa com Deficiência)</option>
+<option value="Aposentadoria Rural ou Segurada Especial">Aposentadoria Rural / Segurado Especial</option>
+<option value="Salário-Maternidade (Urbano ou Rural)">Salário-Maternidade (CLT, MEI ou Desempregada)</option>
+<option value="Outro Assunto Jurídico">Outro Assunto Jurídico</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Case Description -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface font-semibold" for="case-description">
+                  Breve relato do caso ou dúvida
+                </label>
+<textarea class="w-full p-4 rounded-lg bg-surface text-on-surface font-body-md text-body-md border-0 ring-1 ring-outline-variant/40 focus:ring-2 focus:ring-primary focus:outline-none transition-all placeholder:text-outline" id="case-description" name="case-description" placeholder="Conte em poucas linhas o que aconteceu, se já passou por perícia no INSS ou se tem alguma data limite..." rows="4"></textarea>
+</div>
+<!-- Submit Button -->
+<!-- Document Attachment Section -->
+<div class="space-y-3.5 p-4 rounded-xl bg-surface-container-low/70 ring-1 ring-outline-variant/30">
+  <div class="space-y-1">
+    <div class="flex items-center gap-2 text-primary font-label-md text-label-md font-semibold">
+      <span class="material-symbols-outlined text-[20px]">attach_file</span>
+      <span>Possui comprovantes, laudos ou documentos para anexar?</span>
+    </div>
+    <p class="font-body-sm text-body-sm text-on-surface-variant">
+      Selecione os itens que você já tem em mãos para agilizar a triagem preliminar:
+    </p>
+  </div>
+
+  <!-- Checkbox Selector Pills -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+    <label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface hover:bg-surface-container transition-colors cursor-pointer ring-1 ring-outline-variant/30">
+      <input type="checkbox" name="doc-type" value="Laudo ou Atestado Médico recente" class="w-4 h-4 text-primary rounded border-outline-variant focus:ring-primary">
+      <span class="font-body-sm text-body-sm text-on-surface">Laudo / Atestado Médico recente</span>
+    </label>
+    <label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface hover:bg-surface-container transition-colors cursor-pointer ring-1 ring-outline-variant/30">
+      <input type="checkbox" name="doc-type" value="Carta de Indeferimento do INSS" class="w-4 h-4 text-primary rounded border-outline-variant focus:ring-primary">
+      <span class="font-body-sm text-body-sm text-on-surface">Carta de Indeferimento do INSS</span>
+    </label>
+    <label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface hover:bg-surface-container transition-colors cursor-pointer ring-1 ring-outline-variant/30">
+      <input type="checkbox" name="doc-type" value="Extrato CNIS ou Carteira de Trabalho" class="w-4 h-4 text-primary rounded border-outline-variant focus:ring-primary">
+      <span class="font-body-sm text-body-sm text-on-surface">Extrato CNIS / Carteira de Trabalho</span>
+    </label>
+    <label class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface hover:bg-surface-container transition-colors cursor-pointer ring-1 ring-outline-variant/30">
+      <input type="checkbox" name="doc-type" value="Comprovante ou Protocolo de Requerimento" class="w-4 h-4 text-primary rounded border-outline-variant focus:ring-primary">
+      <span class="font-body-sm text-body-sm text-on-surface">Comprovante / Protocolo de Requerimento</span>
+    </label>
+  </div>
+
+  <!-- Guidance Box -->
+  <div class="p-3.5 rounded-lg bg-surface-container-lowest border-l-4 border-primary space-y-2 text-on-surface-variant font-body-sm text-body-sm">
+    <div class="flex items-center gap-2 font-semibold text-on-surface">
+      <span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+      <span>Como funciona o envio de documentos com sigilo:</span>
+    </div>
+    <p class="leading-relaxed">
+      Após clicar no botão abaixo, a conversa oficial do WhatsApp será iniciada com o resumo do seu caso. Em seguida, basta usar o ícone de anexo (clipe ou câmera) do próprio WhatsApp para nos enviar as fotos legíveis ou PDFs dos laudos e comprovantes com total sigilo profissional e criptografia de ponta a ponta.
+    </p>
+    <div class="pt-1 flex items-center justify-between flex-wrap gap-2 text-primary font-label-sm text-label-sm">
+      <span class="flex items-center gap-1">
+        <span class="material-symbols-outlined text-[16px]">lightbulb</span>
+        <span>Dica: evite reflexos de lâmpadas ou cortes nas bordas do laudo.</span>
+      </span>
+      <a href="#" class="inline-flex items-center gap-1 font-semibold hover:underline text-primary">
+        <span>Ver Guia: Como Fotografar Laudos</span>
+        <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+      </a>
+    </div>
+  </div><div class="p-4 rounded-xl bg-surface-container-lowest ring-1 ring-outline-variant/30 space-y-4 mt-2" id="doc-simulation-container"><div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-outline-variant/30 pb-3"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[20px]">compare</span><span class="font-label-md text-label-md text-on-surface font-semibold">Simulador de Envio: Modelo Aprovado vs. Erros Comuns</span></div><div class="inline-flex items-center bg-surface-container p-1 rounded-lg gap-1"><button type="button" id="tab-btn-approved" onclick="switchDocTab(&#39;approved&#39;)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md font-label-sm text-label-sm font-semibold bg-primary text-on-primary shadow-sm transition-all cursor-pointer"><span class="material-symbols-outlined text-[16px]">check_circle</span><span>Foto Aprovada</span></button><button type="button" id="tab-btn-rejected" onclick="switchDocTab(&#39;rejected&#39;)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md font-label-sm text-label-sm font-semibold text-on-surface-variant hover:text-on-surface transition-all cursor-pointer"><span class="material-symbols-outlined text-[16px]">cancel</span><span>Foto Reprovada (Erros)</span></button></div></div><div id="tab-content-approved" class="space-y-3"><div class="flex items-center justify-between flex-wrap gap-2"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold"><span class="w-2 h-2 rounded-full bg-primary inline-block"></span><span>Documento Legível • 100% Aceito no INSS</span></span><span class="text-label-sm font-label-sm text-on-surface-variant">Padrão Ideal para o Perito Médico Federal</span></div><div class="flex flex-col sm:flex-row gap-4 items-stretch"><div class="w-full sm:w-36 h-48 bg-surface rounded-lg ring-1 ring-outline-variant/40 shadow-sm p-3 flex flex-col justify-between shrink-0 relative overflow-hidden select-none"><div class="space-y-1.5"><div class="flex items-center justify-between border-b border-outline-variant/30 pb-1"><div class="h-2 w-12 bg-primary/30 rounded"></div><div class="h-2 w-6 bg-outline-variant rounded"></div></div><div class="h-1.5 w-20 bg-on-surface-variant/20 rounded mt-1"></div><div class="h-1.5 w-16 bg-on-surface-variant/20 rounded"></div><div class="mt-2 space-y-1"><div class="h-1 w-full bg-on-surface-variant/15 rounded"></div><div class="h-1 w-full bg-on-surface-variant/15 rounded"></div><div class="h-1 w-4/5 bg-on-surface-variant/15 rounded"></div></div><div class="mt-2 p-1 rounded bg-surface-container text-[8px] font-semibold text-primary inline-block">CID-10: M54.5 / M51.1</div></div><div class="pt-2 border-t border-outline-variant/30 flex items-end justify-between"><div class="space-y-0.5"><div class="h-1 w-12 bg-on-surface-variant/25 rounded"></div><div class="text-[7px] text-on-surface-variant font-medium">CRM/MT 8.420</div></div><div class="w-7 h-7 rounded border border-primary/40 flex items-center justify-center"><span class="material-symbols-outlined text-primary text-[14px]">verified_user</span></div></div><div class="absolute top-1 right-1"><span class="material-symbols-outlined text-primary text-[14px]">check_circle</span></div></div><div class="flex-1 flex flex-col justify-between space-y-3"><div class="space-y-1"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">picture_as_pdf</span><span class="font-label-md text-label-md text-on-surface font-semibold">Laudo_Ortopedia_Pericia_INSS.pdf</span><span class="font-label-sm text-label-sm text-on-surface-variant">(1.8 MB)</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Documento capturado sobre superfície plana, iluminação natural uniforme e total nitidez nas assinaturas, datas e carimbo médico.</p></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2"><div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface"><span class="material-symbols-outlined text-primary text-[16px]">check</span><span>4 Bordas e cantos visíveis sem cortes</span></div><div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface"><span class="material-symbols-outlined text-primary text-[16px]">check</span><span>Boa iluminação sem reflexo de flash</span></div><div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface"><span class="material-symbols-outlined text-primary text-[16px]">check</span><span>Texto nítido (CRM, CID e diagnóstico)</span></div><div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface"><span class="material-symbols-outlined text-primary text-[16px]">check</span><span>Fundo neutro e documento plano</span></div></div></div></div><div class="pt-2 flex items-center justify-between flex-wrap gap-2 text-on-surface-variant font-label-sm text-label-sm border-t border-outline-variant/20"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[16px]">task_alt</span><span>Checklist de conformidade técnica aprovado</span></span><span class="text-primary font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[15px]">lock</span><span>Transmissão Segura via WhatsApp</span></span></div></div><div id="tab-content-rejected" class="hidden space-y-3"><div class="flex items-center justify-between flex-wrap gap-2"><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-error font-label-sm text-label-sm font-semibold"><span class="material-symbols-outlined text-[14px]">warning</span><span>Foto com Erros • Risco de Exigência ou Indeferimento</span></span><span class="text-label-sm font-label-sm text-error font-medium">3 Não-conformidades detectadas</span></div><div class="flex flex-col sm:flex-row gap-4 items-stretch"><div class="w-full sm:w-36 h-48 bg-surface-variant rounded-lg ring-1 ring-error/40 shadow-sm p-3 flex flex-col justify-between shrink-0 relative overflow-hidden select-none border-l-4 border-error"><div class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/70 to-white/90 pointer-events-none"></div><div class="space-y-1.5 opacity-60"><div class="flex items-center justify-between border-b border-outline-variant/30 pb-1"><div class="h-2 w-10 bg-on-surface-variant/30 rounded"></div></div><div class="h-1.5 w-16 bg-on-surface-variant/20 rounded mt-1"></div><div class="mt-3 space-y-1"><div class="h-1 w-full bg-on-surface-variant/15 rounded"></div><div class="h-1 w-3/4 bg-on-surface-variant/15 rounded"></div></div></div><div class="absolute top-12 left-3 right-3 p-1 rounded bg-error/90 text-on-error text-[8px] font-semibold text-center shadow-sm">Clarão do Flash (Texto Ilegível)</div><div class="pt-2 border-t border-outline-variant/30 flex items-end justify-between relative z-10"><div class="space-y-0.5"><div class="text-[7px] text-error font-semibold flex items-center gap-0.5"><span class="material-symbols-outlined text-[10px]">block</span><span>CRM Oculto</span></div></div><div class="w-6 h-6 rounded-full bg-on-surface-variant/40 flex items-center justify-center text-[7px] text-on-primary font-bold">Dedo</div></div><div class="absolute top-1 right-1"><span class="material-symbols-outlined text-error text-[16px]">cancel</span></div></div><div class="flex-1 flex flex-col justify-between space-y-3"><div class="space-y-1"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-error text-[18px]">error_outline</span><span class="font-label-md text-label-md text-error font-semibold">Foto_Laudo_Inadequada.jpg</span><span class="font-label-sm text-label-sm text-error">(Reprovado no Meu INSS)</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Erros comuns como reflexo direto do flash, cantos cortados e dedos segurando o papel levam o perito do INSS a converter o pedido em <em>Exigência Cumprimento</em>, atrasando o benefício em meses.</p></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2"><div class="flex items-center gap-1.5 p-2 rounded-lg bg-error-container/30 font-label-sm text-label-sm text-error"><span class="material-symbols-outlined text-[16px]">close</span><span>Reflexo cobrindo o CID e prescrição médica</span></div><div class="flex items-center gap-1.5 p-2 rounded-lg bg-error-container/30 font-label-sm text-label-sm text-error"><span class="material-symbols-outlined text-[16px]">close</span><span>Bordas cortadas e dedos sobre a folha</span></div><div class="flex items-center gap-1.5 p-2 rounded-lg bg-error-container/30 font-label-sm text-label-sm text-error"><span class="material-symbols-outlined text-[16px]">close</span><span>Foto inclinada e fora de foco (borrada)</span></div><div class="flex items-center gap-1.5 p-2 rounded-lg bg-error-container/30 font-label-sm text-label-sm text-error"><span class="material-symbols-outlined text-[16px]">close</span><span>Sombra escura do celular sobre o carimbo</span></div></div></div></div><div class="p-3 rounded-lg bg-surface-container-high border-l-4 border-primary flex items-start gap-2.5 text-on-surface font-body-sm text-body-sm"><span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">tips_and_updates</span><p><strong class="text-primary font-semibold">Como corrigir rapidamente:</strong> Apoie o documento aberto sobre uma mesa bem iluminada, desligue o flash do smartphone e tire a foto diretamente de cima para baixo, enquadrando as quatro bordas do papel.</p></div></div></div><div class="p-4 rounded-xl bg-surface-container-lowest ring-1 ring-outline-variant/30 space-y-3 mt-3"><div class="flex items-center justify-between flex-wrap gap-2"><div class="flex items-center gap-2 text-primary font-label-md text-label-md font-semibold"><span class="material-symbols-outlined text-[20px]">document_scanner</span><span>Dica Recomendada: Use Aplicativos Gratuitos de Escaneamento</span></div><span class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">100% Gratuito</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Para garantir máxima nitidez e aprovação imediata pelo perito do INSS, recomendamos digitalizar com aplicativos gratuitos de escaneamento pelo celular. Eles alinham as bordas automaticamente, removem reflexos e agrupam várias páginas em um único arquivo PDF organizado.</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1"><div class="p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">android</span><div><div class="font-label-sm text-label-sm text-on-surface font-semibold">Android (Google Play)</div><p class="font-body-sm text-body-sm text-on-surface-variant text-[13px]"><strong>CamScanner</strong>, <strong>Adobe Scan</strong> ou digitalização nativa pelo <strong>Google Drive</strong> (ícone de câmera).</p></div></div><div class="p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">phone_iphone</span><div><div class="font-label-sm text-label-sm text-on-surface font-semibold">iPhone / iOS (Apple)</div><p class="font-body-sm text-body-sm text-on-surface-variant text-[13px]">App nativo <strong>Notas</strong> ou <strong>Arquivos</strong> (toque na câmera &gt; <em>Escanear Documentos</em>) ou <strong>Adobe Scan</strong>.</p></div></div></div><div class="p-2.5 rounded-lg bg-surface-container flex items-center justify-between flex-wrap gap-2 text-on-surface-variant font-label-sm text-label-sm"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-primary text-[16px]">verified</span><span>Gera um único PDF leve, legível e perfeito para envio no WhatsApp e Meu INSS</span></div><span class="text-primary font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[15px]">attachment</span><span>Fácil de anexar</span></span></div></div><div class="p-6 rounded-2xl bg-surface-container-lowest ring-1 ring-outline-variant/30 space-y-6 mt-4 shadow-sm" id="mobile-scanner-tutorial-guide"><div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-outline-variant/30 pb-4"><div class="space-y-1"><div class="flex items-center gap-2"><span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[15px]">document_scanner</span><span>Digitalização Oficial Gratuita</span></span><span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">100% Nativo Sem Baixar Apps</span></div><h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Como Escanear Documentos no Celular sem Erros</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Selecione o seu smartphone abaixo para ver o tutorial com fotos passo a passo:</p></div><div class="inline-flex items-center bg-surface-container p-1 rounded-xl gap-1 shrink-0"><button type="button" id="btn-os-iphone" onclick="switchScanOSTab(&#39;iphone&#39;)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg font-label-sm text-label-sm font-semibold bg-primary text-on-primary shadow-sm transition-all cursor-pointer"><span class="material-symbols-outlined text-[16px]">phone_iphone</span><span>iPhone (App Notas)</span></button><button type="button" id="btn-os-android" onclick="switchScanOSTab(&#39;android&#39;)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg font-label-sm text-label-sm font-semibold text-on-surface-variant hover:text-on-surface transition-all cursor-pointer"><span class="material-symbols-outlined text-[16px]">android</span><span>Android (Google Drive)</span></button></div></div><div id="os-tab-content-iphone" class="space-y-6"><div class="flex items-center justify-between flex-wrap gap-2"><div class="space-y-0.5"><div class="flex items-center gap-2"><span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">Nativo no iOS • Apple Notas</span><span class="text-label-sm font-label-sm text-on-surface-variant">iPhone / iPad</span></div><h5 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Passo a Passo Ilustrado: Como Escanear no App Notas do iPhone</h5><p class="font-body-sm text-body-sm text-on-surface-variant">Digitalização oficial da Apple que gera um arquivo PDF leve, nítido e com corte automático das bordas, sem precisar baixar aplicativos de terceiros.</p></div></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">1</span><span class="material-symbols-outlined text-primary text-[20px]">edit_note</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Abra o app Notas</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Abra o aplicativo nativo <strong>Notas</strong> do seu iPhone e toque no botão de composição (ícone de quadrado com lápis no canto inferior direito) para iniciar uma nova nota.</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">touch_app</span><span>Ícone nativo amarelo</span></div></div><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">2</span><span class="material-symbols-outlined text-primary text-[20px]">photo_camera</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Toque na Câmera</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Acima do teclado virtual, toque no ícone de <strong>Câmera fotográfica</strong>. No menu suspenso que surgir na tela, selecione a opção <strong>Escanear Documentos</strong>.</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">checklist</span><span>Menu: Escanear Documentos</span></div></div><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">3</span><span class="material-symbols-outlined text-primary text-[20px]">crop_free</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Aponte para o Laudo</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Mantenha o laudo sobre uma mesa. A câmera detectará o papel com uma sobreposição amarela e tirará a foto automaticamente, ajustando a perspectiva e o foco sem tremer.</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">auto_awesome</span><span>Enquadramento automático</span></div></div><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">4</span><span class="material-symbols-outlined text-primary text-[20px]">share</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Salvar e Compartilhar</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Toque no botão <strong>Salvar</strong> no canto inferior direito. O documento vira um PDF pronto na nota: toque em <strong>Compartilhar</strong> e selecione o <strong>WhatsApp</strong> do Dr. Rodrigo.</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">picture_as_pdf</span><span>Gera arquivo PDF direto</span></div></div></div><div class="p-4 rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col lg:flex-row items-center gap-6"><div class="w-full lg:w-48 h-56 bg-surface-container-highest rounded-2xl ring-2 ring-primary/40 shadow-sm p-3 flex flex-col justify-between relative overflow-hidden select-none shrink-0"><div class="flex items-center justify-between border-b border-outline-variant/30 pb-1"><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary inline-block"></span><span class="text-[8px] font-semibold text-on-surface">Escanear (iOS)</span></div><div class="text-[8px] text-primary font-semibold">Automático</div></div><div class="my-auto relative p-2 bg-surface/90 rounded border-2 border-primary shadow-sm flex flex-col justify-between space-y-1.5"><div class="absolute -top-1.5 -left-1.5 w-3 h-3 border-t-2 border-l-2 border-primary"></div><div class="absolute -top-1.5 -right-1.5 w-3 h-3 border-t-2 border-r-2 border-primary"></div><div class="absolute -bottom-1.5 -left-1.5 w-3 h-3 border-b-2 border-l-2 border-primary"></div><div class="absolute -bottom-1.5 -right-1.5 w-3 h-3 border-b-2 border-r-2 border-primary"></div><div class="h-1.5 w-16 bg-primary/40 rounded"></div><div class="h-1 w-full bg-on-surface-variant/20 rounded"></div><div class="h-1 w-full bg-on-surface-variant/20 rounded"></div><div class="h-1 w-3/4 bg-on-surface-variant/20 rounded"></div><div class="p-0.5 rounded bg-primary/10 text-[7px] text-primary font-semibold text-center mt-1">Bordas detectadas com precisão</div></div><div class="flex items-center justify-between pt-1 border-t border-outline-variant/30"><span class="text-[8px] text-on-surface-variant">Cancelar</span><div class="w-6 h-6 rounded-full border-2 border-primary flex items-center justify-center"><div class="w-4 h-4 rounded-full bg-primary"></div></div><span class="text-[8px] text-primary font-semibold">Salvar (1)</span></div></div><div class="space-y-2 flex-1"><div class="flex items-center gap-2 text-primary font-label-md text-label-md font-semibold"><span class="material-symbols-outlined text-[20px]">auto_stories</span><span>Dica Importante: Como juntar Várias Páginas (Frente e Verso)</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Após enquadrar a primeira folha, a câmera do app Notas continua aberta esperando o próximo documento. Apenas <strong>vire a página do laudo ou o verso da CNH/RG</strong> e deixe a câmera capturar a folha seguinte. Só toque em <strong>&#39;Salvar&#39;</strong> depois que todas as páginas forem fotografadas — assim você envia um único documento em vez de várias mensagens soltas.</p><div class="flex items-center gap-2 pt-1 font-label-sm text-label-sm text-on-surface"><span class="material-symbols-outlined text-primary text-[16px]">check_circle</span><span>Economiza memória no celular e acelera a triagem da perícia médica.</span></div></div></div></div><div id="os-tab-content-android" class="hidden space-y-6"><div class="flex items-center justify-between flex-wrap gap-2"><div class="space-y-0.5"><div class="flex items-center gap-2"><span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">android</span><span>Nativo no Android • Google Drive (Sem Instalar Nada)</span></span><span class="text-label-sm font-label-sm text-primary font-medium">Samsung, Motorola, Xiaomi e outros</span></div><h5 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Passo a Passo Ilustrado: Como Escanear no Google Drive do Android</h5><p class="font-body-sm text-body-sm text-on-surface-variant">Digitalize documentos, laudos e identidades pelo app Google Drive pré-instalado em qualquer celular Android, gerando um PDF único, nítido e com corte automático das bordas.</p></div></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">1</span><span class="material-symbols-outlined text-primary text-[20px]">add_to_drive</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Abra o Google Drive</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Localize o app <strong>Google Drive</strong> no seu aparelho e toque no botão flutuante colorido <strong>&#39;+&#39;</strong> (canto inferior direito) ou no ícone de Câmera na barra de busca superior.</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">touch_app</span><span>Botão &#39;+&#39; ou Câmera do Drive</span></div></div><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">2</span><span class="material-symbols-outlined text-primary text-[20px]">document_scanner</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Selecione &#39;Digitalizar&#39;</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">No menu de criação que se abrir, toque na opção <strong>Digitalizar</strong> (ícone de câmera/scanner) para ativar o scanner integrado oficial do Google.</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">photo_camera</span><span>Opção Digitalizar</span></div></div><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">3</span><span class="material-symbols-outlined text-primary text-[20px]">crop_free</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Aponte para o Documento</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Mantenha o laudo sobre a mesa. O Google Drive detecta as bordas em azul/verde e dispara automaticamente (ou aperte o botão azul de disparo).</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">auto_awesome</span><span>Detecção de bordas azul</span></div></div><div class="p-4 rounded-xl bg-surface-container-low flex flex-col justify-between space-y-3 ring-1 ring-outline-variant/20 hover:shadow-md transition-all"><div class="space-y-2.5"><div class="flex items-center justify-between"><span class="w-7 h-7 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">4</span><span class="material-symbols-outlined text-primary text-[20px]">share</span></div><div class="font-label-md text-label-md text-on-surface font-semibold">Ajustar, Salvar &amp; Compartilhar</div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Use o botão de corte/filtro se necessário, toque em <strong>&#39;Salvar&#39;</strong> e compartilhe o PDF diretamente no <strong>WhatsApp Oficial</strong> do Dr. Rodrigo.</p></div><div class="pt-2 border-t border-outline-variant/20 flex items-center gap-1.5 text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">picture_as_pdf</span><span>PDF gerado e salvo no Drive</span></div></div></div><div class="p-4 rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col lg:flex-row items-center gap-6"><div class="w-full lg:w-48 h-56 bg-surface-container-highest rounded-2xl ring-2 ring-primary/40 shadow-sm p-3 flex flex-col justify-between relative overflow-hidden select-none shrink-0"><div class="flex items-center justify-between border-b border-outline-variant/30 pb-1"><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary inline-block"></span><span class="text-[8px] font-semibold text-on-surface">Drive Scanner (Android)</span></div><div class="flex items-center gap-1 text-[8px] text-primary font-semibold"><span class="material-symbols-outlined text-[12px]">palette</span><span>P&amp;B / Cor</span></div></div><div class="my-auto relative p-2 bg-surface/90 rounded border-2 border-secondary shadow-sm flex flex-col justify-between space-y-1.5"><div class="absolute -top-1.5 -left-1.5 w-3 h-3 border-t-2 border-l-2 border-secondary"></div><div class="absolute -top-1.5 -right-1.5 w-3 h-3 border-t-2 border-r-2 border-secondary"></div><div class="absolute -bottom-1.5 -left-1.5 w-3 h-3 border-b-2 border-l-2 border-secondary"></div><div class="absolute -bottom-1.5 -right-1.5 w-3 h-3 border-b-2 border-r-2 border-secondary"></div><div class="h-1.5 w-16 bg-secondary/40 rounded"></div><div class="h-1 w-full bg-on-surface-variant/20 rounded"></div><div class="h-1 w-full bg-on-surface-variant/20 rounded"></div><div class="h-1 w-3/4 bg-on-surface-variant/20 rounded"></div><div class="p-0.5 rounded bg-secondary-container text-[7px] text-on-secondary-container font-semibold text-center mt-1">Contorno geométrico detectado</div></div><div class="flex items-center justify-between pt-1 border-t border-outline-variant/30"><div class="flex items-center gap-1.5"><div class="w-5 h-5 rounded bg-surface-container flex items-center justify-center font-bold text-primary text-[10px] ring-1 ring-outline-variant/40">+</div><span class="text-[7px] text-on-surface-variant">Add pág</span></div><div class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[14px]">crop</span><span class="text-[8px] font-semibold text-primary bg-primary-fixed px-1.5 py-0.5 rounded">Salvar PDF</span></div></div></div><div class="space-y-2 flex-1"><div class="flex items-center gap-2 text-primary font-label-md text-label-md font-semibold"><span class="material-symbols-outlined text-[20px]">add_circle</span><span>Dica Importante: Como juntar Frente e Verso no Google Drive</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Para digitalizar laudos com várias folhas ou documentos com frente e verso (como RG ou CNH), <strong>NÃO clique em Salvar ainda</strong>. Toque no <strong>ícone de &#39;+&#39; (Adicionar página)</strong> no canto inferior esquerdo da tela de prévia do Google Drive. Repita o escaneamento para cada página adicional e, no final, clique em <strong>&#39;Salvar&#39;</strong> para compilar tudo em um único arquivo PDF oficial.</p><div class="flex items-center gap-2 pt-1 font-label-sm text-label-sm text-on-surface"><span class="material-symbols-outlined text-primary text-[16px]">verified</span><span>Gera um PDF único, aceito de primeira pelos peritos federais sem desordenar folhas.</span></div></div></div></div></div>
+</div><div class="space-y-3 pt-2"><button class="w-full h-14 rounded-lg bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container font-label-lg text-label-lg font-semibold flex items-center justify-center gap-3 transition-all shadow-md group cursor-pointer" type="submit">
+  <span class="material-symbols-outlined text-[22px] group-hover:translate-x-0.5 transition-transform">send</span>
+  <span>Enviar Mensagem e Anexar Documentos no WhatsApp</span>
+</button>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center flex items-center justify-center gap-1.5 flex-wrap">
+  <span class="material-symbols-outlined text-[15px] text-primary">lock</span>
+  <span>Ao clicar, o WhatsApp abrirá com o resumo do caso e você poderá anexar os laudos pelo clipe ou câmera.</span>
+</p></div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Complementary Guides & Practical Support Section -->
+<section class="w-full py-16 bg-surface-container-low/60">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="bg-surface-container-lowest rounded-2xl p-8 lg:p-12 shadow-sm flex flex-col lg:flex-row items-center justify-between gap-8">
+<div class="space-y-4 max-w-2xl">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>Tutoriais Práticos &amp; Guias Passo a Passo</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">
+            Ainda com dúvidas sobre documentos e assinaturas digitais?
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Preparamos guias ilustrados que explicam exatamente <em>Como Fotografar Documentos e Laudos Médicos sem Reflexos para o INSS</em> e <em>Como Assinar Procurações Gratuitamente com sua Conta Gov.br</em> sem precisar sair de casa.
+          </p>
+<div class="flex flex-wrap gap-4 pt-2">
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>100% Gratuito</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Explicado de Forma Simples</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Válido para todo o Brasil</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col gap-3 w-full lg:w-auto shrink-0">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-all font-label-md text-label-md font-semibold text-center" href="#">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>Guia: Fotografar Laudos</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-all font-label-md text-label-md font-semibold shadow-sm text-center" href="#">
+<span class="material-symbols-outlined text-[18px]">draw</span>
+<span>Guia: Assinatura Gov.br</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Logic for FAQ Filtering and WhatsApp Direct Dispatch -->
+<script>
+    // FAQ Category Filter Logic
+    const filterButtons = document.querySelectorAll('.faq-filter-btn');
+    const faqItems = document.querySelectorAll('.faq-item');
+    const searchInput = document.getElementById('faq-search-input');
+    const clearSearchBtn = document.getElementById('clear-search-btn');
+    const emptyState = document.getElementById('faq-empty-state');
+
+    let currentCategory = 'all';
+
+    function applyFilters() {
+      const searchTerm = (searchInput.value || '').toLowerCase().trim();
+      let visibleCount = 0;
+
+      faqItems.forEach(item => {
+        const itemCat = item.getAttribute('data-category');
+        const text = item.textContent.toLowerCase();
+
+        const matchesCat = (currentCategory === 'all' || itemCat === currentCategory);
+        const matchesSearch = (!searchTerm || text.includes(searchTerm));
+
+        if (matchesCat && matchesSearch) {
+          item.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          b.classList.add('bg-surface-container', 'text-on-surface');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        btn.classList.remove('bg-surface-container', 'text-on-surface');
+
+        currentCategory = btn.getAttribute('data-cat');
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', () => {
+      if (searchInput.value.trim().length > 0) {
+        clearSearchBtn.classList.remove('hidden');
+      } else {
+        clearSearchBtn.classList.add('hidden');
+      }
+      applyFilters();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      applyFilters();
+    });
+
+    // Form submission to structured WhatsApp URL
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('client-name').value.trim();
+      const phone = document.getElementById('client-phone').value.trim();
+      const caseType = document.getElementById('case-type').value;
+      const description = document.getElementById('case-description').value.trim();
+
+      const message = `*Olá, Dr. Rodrigo Brandão Correa e equipe!* %0A%0A` +
+        `Gostaria de uma orientação jurídica pelo plantão do escritório:%0A%0A` +
+        `• *Nome Completo:* ${encodeURIComponent(name)}%0A` +
+        `• *WhatsApp:* ${encodeURIComponent(phone)}%0A` +
+        `• *Assunto:* ${encodeURIComponent(caseType)}%0A` +
+        (description ? `• *Breve Relato:* ${encodeURIComponent(description)}%0A%0A` : `%0A`) +
+        `_Mensagem originada pela Central de Atendimento Oficial._`;
+
+      const whatsappUrl = `https://wa.me/5565996644169?text=${message}`;
+      window.open(whatsappUrl, '_blank');
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface py-16 shadow-[0_-1px_8px_rgba(28,27,25,0.02)]"><div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10"><div class="space-y-4"><div class="flex items-center gap-3"><img alt="Brandão Correa Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBfN8ur2Y5GkoT1sGrHXxqBuMDD6H1H4wvB1_6g5izbI3Uif1TO3wF4w2Vs7i9sfT7ngbaP5nsNDMXL962wDkQPqEnEhOg7fHxOMjyUT08xrybHMV3rgj-m5ZLimK6xh_CD3VejrBoryxreN88mMRonx0WrpG5HY_gyn-atyaZcv9jhlkgm46g9k0BwRmBKWJRf4KlM_G3iLoT0UTL-CjX6-7gf3Yags42pLVTO29nHDQ"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Brandão Correa</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Assessoria Jurídica especializada sob liderança do Dr. Rodrigo Brandão Correa (OAB/MT 16.113). Sede em Cuiabá/MT com atendimento digital humanizado e célere para segurados de todo o Brasil.</p><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-primary text-[16px]">verified</span><span>Atuação Nacional Conforme Provimento OAB</span></div></div><div class="space-y-3"><h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Áreas de Atuação</h3><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Auxílio-Doença e Incapacidade</a></li><li><a class="hover:text-primary transition-colors" href="#">Auxílio-Acidente &amp; Sequelas</a></li><li><a class="hover:text-primary transition-colors" href="#">Benefício de Prestação Continuada (BPC/LOAS)</a></li><li><a class="hover:text-primary transition-colors" href="#">Aposentadorias Urbanas e Rurais</a></li><li><a class="hover:text-primary transition-colors" href="#">Aposentadoria da Pessoa com Deficiência (PCD)</a></li><li><a class="hover:text-primary transition-colors" href="#">Trabalhadores de Plataforma &amp; Autônomos</a></li><li><a class="hover:text-primary transition-colors" href="#mutirao">Mutirão de Perícias do INSS</a></li></ul></div><div class="space-y-3"><h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Atualizações Diárias &amp; IA</h3><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors flex items-center justify-between" href="#"><span>Radar INSS Hoje</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high text-primary">IA</span></a></li><li><a class="hover:text-primary transition-colors" href="#">Regras de Transição Explicadas</a></li><li><a class="hover:text-primary transition-colors" href="#">Passo a Passo Meu INSS (Gov.br)</a></li><li><a class="hover:text-primary transition-colors" href="#">Simulador de Requisitos Previdenciários</a></li><li><a class="hover:text-primary transition-colors" href="#">E-book Gratuito de Direitos do Aposentado</a></li></ul></div><div class="space-y-3"><h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Canais de Atendimento</h3><div class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">call</span><span>(65) 3052-5278</span></p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">phone_iphone</span><span>(65) 99664-4169</span></p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">schedule</span><span>Seg a Sex: 08h às 18h (Cuiabá)</span></p><p class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">location_on</span><span>Edifício Maruanã, Av. do CPA, Cuiabá - MT</span></p></div><div class="pt-2"><a class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-variant transition-colors font-label-md text-label-md font-semibold" href="https://wa.me/5565996644169" rel="noopener noreferrer" target="_blank">Falar com Advogado de Plantão</a></div></div></div><div class="max-w-7xl mx-auto px-6 lg:px-12 mt-12 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant"><p>© 2025 Brandão Correa Assessoria Jurídica · OAB/MT 16.113. Todos os direitos reservados.</p><p class="text-center md:text-right text-label-sm font-label-sm max-w-xl">Aviso Legal: As publicações deste portal e as sínteses com inteligência artificial têm caráter exclusivamente informativo e educativo, em estrita observância ao Código de Ética e Disciplina da OAB.</p></div></footer>
+
+
+
+
+
+</body></html>
